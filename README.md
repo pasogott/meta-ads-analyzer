@@ -2,6 +2,8 @@
 
 A Claude Code skill + MCP server setup for expert-level Meta Ads campaign analysis. Includes the **Breakdown Effect** framework, Learning Phase diagnostics, and 9 reference documents from Meta's official documentation.
 
+Created by [Mathias Schusterman](https://mathiaschu.com), CEO of [Clica](https://clica.agency), a growth agency for eCommerce.
+
 ## What It Does
 
 When installed, Claude Code can:
